@@ -1,0 +1,23 @@
+{
+ "arquivos": [
+  {
+   "nome": "ggml-large-v3-turbo-q4_0.bin",
+   "partes": [
+    "ggml-large-v3-turbo-q4_0.bin.000",
+    "ggml-large-v3-turbo-q4_0.bin.001",
+    "ggml-large-v3-turbo-q4_0.bin.002",
+    "ggml-large-v3-turbo-q4_0.bin.003",
+    "ggml-large-v3-turbo-q4_0.bin.004",
+    "ggml-large-v3-turbo-q4_0.bin.005"
+   ],
+   "tamanho": 473992235
+  },
+  {
+   "nome": "whisper-src.tar.gz",
+   "partes": [
+    "whisper-src.tar.gz.000"
+   ],
+   "tamanho": 1878706
+  }
+ ]
+}
